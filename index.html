@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VietTravel — Khám Phá Việt Nam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon">&#9992;</span>
+        <span class="logo-text">Viet<strong>Travel</strong></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#destinations">Điểm đến</a></li>
+        <li><a href="#experiences">Trải nghiệm</a></li>
+        <li><a href="#gallery">Bộ sưu tập</a></li>
+        <li><a href="#testimonials">Đánh giá</a></li>
+        <li><a href="#contact" class="btn btn-primary btn-sm">Đặt ngay</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="container hero-content">
+      <span class="hero-badge">Khám phá thiên nhiên Việt Nam</span>
+      <h1 class="hero-title">Hành trình<br><em>tuyệt vời</em> đang<br>chờ đón bạn</h1>
+      <p class="hero-subtitle">Trải nghiệm vẻ đẹp hoang sơ và văn hóa đặc sắc của Việt Nam cùng VietTravel — từ vịnh Hạ Long huyền ảo đến phố cổ Hội An lãng mạn.</p>
+      <div class="hero-actions">
+        <a href="#destinations" class="btn btn-primary btn-lg">Khám phá ngay</a>
+        <a href="#experiences" class="btn btn-outline btn-lg">Xem trải nghiệm</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number" data-target="150">0</span>+
+          <span class="stat-label">Điểm đến</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="50000">0</span>+
+          <span class="stat-label">Khách hàng</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="98">0</span>%
+          <span class="stat-label">Hài lòng</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Cuộn xuống</span>
+      <div class="scroll-indicator"></div>
+    </div>
+  </section>
+
+  <!-- Destinations -->
+  <section class="destinations section" id="destinations">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Điểm đến nổi bật</span>
+        <h2 class="section-title">Những vùng đất <em>đáng đến</em> nhất</h2>
+        <p class="section-desc">Khám phá những địa danh nổi tiếng nhất Việt Nam, từ miền núi phía Bắc đến đồng bằng phương Nam.</p>
+      </div>
+      <div class="destinations-grid">
+        <div class="dest-card dest-card-large">
+          <div class="dest-image" style="background-image: url('https://images.unsplash.com/photo-1528127269322-539801943592?w=800&q=80')"></div>
+          <div class="dest-overlay">
+            <span class="dest-region">Miền Bắc</span>
+            <h3 class="dest-name">Vịnh Hạ Long</h3>
+            <p class="dest-info">Di sản thiên nhiên thế giới UNESCO với hàng nghìn đảo đá vôi hùng vĩ.</p>
+            <div class="dest-meta">
+              <span>&#9733; 4.9</span>
+              <span>3 ngày 2 đêm</span>
+              <span>Từ 2.500.000đ</span>
+            </div>
+          </div>
+        </div>
+        <div class="dest-card">
+          <div class="dest-image" style="background-image: url('https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?w=600&q=80')"></div>
+          <div class="dest-overlay">
+            <span class="dest-region">Miền Trung</span>
+            <h3 class="dest-name">Phố Cổ Hội An</h3>
+            <p class="dest-info">Thành phố cổ với đèn lồng lung linh bên dòng sông Thu Bồn.</p>
+            <div class="dest-meta">
+              <span>&#9733; 4.8</span>
+              <span>2 ngày 1 đêm</span>
+            </div>
+          </div>
+        </div>
+        <div class="dest-card">
+          <div class="dest-image" style="background-image: url('https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=600&q=80')"></div>
+          <div class="dest-overlay">
+            <span class="dest-region">Tây Bắc</span>
+            <h3 class="dest-name">Sapa</h3>
+            <p class="dest-info">Ruộng bậc thang hùng vĩ và văn hóa dân tộc đặc sắc.</p>
+            <div class="dest-meta">
+              <span>&#9733; 4.7</span>
+              <span>4 ngày 3 đêm</span>
+            </div>
+          </div>
+        </div>
+        <div class="dest-card">
+          <div class="dest-image" style="background-image: url('https://images.unsplash.com/photo-1555921015-5532091f6026?w=600&q=80')"></div>
+          <div class="dest-overlay">
+            <span class="dest-region">Miền Trung</span>
+            <h3 class="dest-name">Đà Nẵng</h3>
+            <p class="dest-info">Thành phố biển năng động với Cầu Vàng nổi tiếng thế giới.</p>
+            <div class="dest-meta">
+              <span>&#9733; 4.8</span>
+              <span>3 ngày 2 đêm</span>
+            </div>
+          </div>
+        </div>
+        <div class="dest-card">
+          <div class="dest-image" style="background-image: url('https://images.unsplash.com/photo-1557750255-c76072572da8?w=600&q=80')"></div>
+          <div class="dest-overlay">
+            <span class="dest-region">Miền Nam</span>
+            <h3 class="dest-name">Phú Quốc</h3>
+            <p class="dest-info">Đảo ngọc với bãi biển trong xanh và hoàng hôn tuyệt đẹp.</p>
+            <div class="dest-meta">
+              <span>&#9733; 4.9</span>
+              <span>4 ngày 3 đêm</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experiences -->
+  <section class="experiences section" id="experiences">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Trải nghiệm độc đáo</span>
+        <h2 class="section-title">Hơn cả một <em>chuyến đi</em></h2>
+        <p class="section-desc">Những hoạt động đặc biệt giúp bạn hòa mình vào văn hóa và thiên nhiên Việt Nam.</p>
+      </div>
+      <div class="exp-grid">
+        <div class="exp-card">
+          <div class="exp-icon">&#127860;</div>
+          <h3>Ẩm Thực Đường Phố</h3>
+          <p>Tour ẩm thực với hướng dẫn viên địa phương, khám phá phở, bánh mì, bún chả và hàng trăm món ngon đặc sắc.</p>
+          <a href="#" class="exp-link">Tìm hiểu thêm &rarr;</a>
+        </div>
+        <div class="exp-card">
+          <div class="exp-icon">&#9968;</div>
+          <h3>Trekking & Mạo Hiểm</h3>
+          <p>Chinh phục Fansipan, khám phá hang Sơn Đoòng, chèo kayak vịnh Lan Hạ và nhiều hành trình thú vị khác.</p>
+          <a href="#" class="exp-link">Tìm hiểu thêm &rarr;</a>
+        </div>
+        <div class="exp-card">
+          <div class="exp-icon">&#127912;</div>
+          <h3>Văn Hóa & Lịch Sử</h3>
+          <p>Tham quan cố đô Huế, đền chùa cổ kính, làng nghề truyền thống và lễ hội dân gian đặc sắc.</p>
+          <a href="#" class="exp-link">Tìm hiểu thêm &rarr;</a>
+        </div>
+        <div class="exp-card">
+          <div class="exp-icon">&#127754;</div>
+          <h3>Biển Đảo & Nghỉ Dưỡng</h3>
+          <p>Nghỉ dưỡng tại những resort đẳng cấp, bãi biển hoang sơ, lặn biển ngắm san hô rực rỡ.</p>
+          <a href="#" class="exp-link">Tìm hiểu thêm &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Bộ sưu tập ảnh</span>
+        <h2 class="section-title">Khoảnh khắc <em>đáng nhớ</em></h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gi-tall">
+          <img src="https://images.unsplash.com/photo-1573790387438-4da905039392?w=600&q=80" alt="Ruộng bậc thang Sapa" loading="lazy">
+          <div class="gallery-caption">Ruộng bậc thang Mù Cang Chải</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1504457047772-27faf1c00561?w=600&q=80" alt="Đèn lồng Hội An" loading="lazy">
+          <div class="gallery-caption">Đèn lồng Hội An</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1540611025311-01df3cef54b5?w=600&q=80" alt="Thuyền trên vịnh Hạ Long" loading="lazy">
+          <div class="gallery-caption">Vịnh Hạ Long</div>
+        </div>
+        <div class="gallery-item gi-wide">
+          <img src="https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=800&q=80" alt="Cầu Vàng Đà Nẵng" loading="lazy">
+          <div class="gallery-caption">Cầu Vàng, Đà Nẵng</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=600&q=80" alt="Phố cổ Hà Nội" loading="lazy">
+          <div class="gallery-caption">Phố cổ Hà Nội</div>
+        </div>
+        <div class="gallery-item gi-tall">
+          <img src="https://images.unsplash.com/photo-1557750255-c76072572da8?w=600&q=80" alt="Biển Phú Quốc" loading="lazy">
+          <div class="gallery-caption">Hoàng hôn Phú Quốc</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Khách hàng nói gì</span>
+        <h2 class="section-title">Những <em>đánh giá</em> chân thực</h2>
+      </div>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-text">"Chuyến đi Hạ Long tuyệt vời nhất trong đời! Đội ngũ hướng dẫn nhiệt tình, lịch trình hợp lý, phong cảnh đẹp không thể tin được."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">NH</div>
+            <div>
+              <strong>Nguyễn Hương</strong>
+              <span>Hà Nội</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card featured">
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-text">"Lần đầu trekking Sapa, mình lo lắm nhưng VietTravel chuẩn bị chu đáo mọi thứ. View ruộng bậc thang đẹp mê hồn, nhất định sẽ quay lại!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">TL</div>
+            <div>
+              <strong>Trần Linh</strong>
+              <span>TP. Hồ Chí Minh</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-text">"Tour ẩm thực Hội An quá đỉnh! Được thử hết các món ngon địa phương, học nấu ăn với người dân. 10/10 recommend!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">PM</div>
+            <div>
+              <strong>Phạm Minh</strong>
+              <span>Đà Nẵng</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Contact -->
+  <section class="cta-section section" id="contact">
+    <div class="container">
+      <div class="cta-content">
+        <h2 class="cta-title">Sẵn sàng cho chuyến đi tiếp theo?</h2>
+        <p class="cta-desc">Đăng ký nhận ưu đãi độc quyền và cập nhật tour mới nhất từ VietTravel.</p>
+        <form class="cta-form" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <input type="text" placeholder="Họ và tên" required>
+            <input type="email" placeholder="Email của bạn" required>
+          </div>
+          <div class="form-group">
+            <select>
+              <option value="">Điểm đến quan tâm</option>
+              <option>Vịnh Hạ Long</option>
+              <option>Phố cổ Hội An</option>
+              <option>Sapa</option>
+              <option>Đà Nẵng</option>
+              <option>Phú Quốc</option>
+              <option>Khác</option>
+            </select>
+            <button type="submit" class="btn btn-primary btn-lg">Đăng ký ngay</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon">&#9992;</span>
+            <span class="logo-text">Viet<strong>Travel</strong></span>
+          </a>
+          <p>Đồng hành cùng bạn trên mọi hành trình khám phá vẻ đẹp Việt Nam.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Điểm đến</h4>
+          <ul>
+            <li><a href="#">Miền Bắc</a></li>
+            <li><a href="#">Miền Trung</a></li>
+            <li><a href="#">Miền Nam</a></li>
+            <li><a href="#">Tây Nguyên</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Dịch vụ</h4>
+          <ul>
+            <li><a href="#">Tour trọn gói</a></li>
+            <li><a href="#">Thuê xe</a></li>
+            <li><a href="#">Đặt khách sạn</a></li>
+            <li><a href="#">Visa & Bảo hiểm</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Liên hệ</h4>
+          <ul>
+            <li>&#128205; 123 Nguyễn Huệ, Q.1, TP.HCM</li>
+            <li>&#128222; 1900 1234</li>
+            <li>&#9993; info@viettravel.vn</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 VietTravel. Thiết kế với &#10084; tại Việt Nam.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
